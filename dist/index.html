@@ -1,209 +1,366 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Ashish Kumar - Flutter Developer building production-focused mobile, web and desktop applications with Firebase and REST APIs.">
-  <meta name="theme-color" content="#0b1739">
-  <title>Ashish Kumar | Flutter Developer</title>
-  <link rel="stylesheet" href="styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ashish Kumar, Flutter app developer</title>
+<meta name="claude:search" content="Portfolio site of a Flutter and full-stack developer. A phone in the hero plays small working library, clinic and rent apps that visitors can tap. Scrolling turns a 3D phone through real app screens and shows an app being built from chat to launch. Shows published apps with ratings and downloads. White, red, green, orange and navy.">
+<meta name="description" content="Ashish Kumar builds Flutter apps and backends for libraries, clinics, schools and rental businesses. Try a working demo.">
+<meta property="og:title" content="Ashish Kumar, Flutter app developer">
+<meta property="og:description" content="Try my library app right on the page.">
+<meta property="og:image" content="https://ashish-kumar-flutter.vercel.app/assets/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231A1B47'/%3E%3Cg fill='%23FFB81C'%3E%3Crect x='7' y='7' width='8' height='8' rx='2'/%3E%3Crect x='17' y='17' width='8' height='8' rx='2'/%3E%3C/g%3E%3Cg fill='%236468A8'%3E%3Crect x='17' y='7' width='8' height='8' rx='2'/%3E%3Crect x='7' y='17' width='8' height='8' rx='2'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="preload" href="assets/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Gabarito;src:url(assets/gabarito.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Onest;src:url(assets/onest.woff2) format("woff2");font-weight:100 900;font-display:swap}
+:root{color-scheme:light;--gold:#FFB81C;--fire:#F4511E;--ink:#14162B;--navy:#1A1B47;--mint:#D8F5EA;--wrap:min(1200px,100% - 40px)}
+*{box-sizing:border-box;min-width:0;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:68px}
+body{font:17px/1.6 Onest,system-ui,sans-serif;color:var(--ink);background:#fff;overflow-x:clip}
+h1,h2,h3{font-family:Gabarito,system-ui,sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.025em;text-wrap:balance}
+h2{font-size:clamp(38px,5.6vw,68px)}
+a{color:inherit;text-underline-offset:4px}
+.w{width:var(--wrap);margin-inline:auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:14px;border:0;background:var(--ink);color:#fff;font:600 17px Onest,system-ui,sans-serif;text-decoration:none;cursor:pointer;transition:transform .15s}
+.btn:active{transform:scale(.96)}
+.btn.line{background:none;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+:focus-visible{outline:3px solid #2F6BFF;outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;z-index:99;background:#fff;padding:10px 16px}
+.rv span{display:inline-block;overflow:clip;padding-bottom:.16em;margin-bottom:-.16em}.rv i{font-style:normal;display:inline-block;transform:translateY(115%);transition:transform .8s calc(var(--i)*80ms) cubic-bezier(.2,.9,.2,1)}.rv.in i{transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main">Skip to content</a>
+<a class="skip" href="#play">Skip to the work</a>
 
-  <header class="site-header">
-    <a class="logo" href="#top" aria-label="Ashish Kumar home">Ashish Kumar<span>.</span></a>
-    <button class="menu-button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><b class="sr-only">Open menu</b></button>
-    <nav id="site-nav" aria-label="Primary navigation">
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
-      <a href="#skills">Skills</a>
-      <a href="#contact">Contact</a>
-      <a class="resume-link" href="assets/Ashish_Kumar_Resume.pdf" target="_blank" rel="noopener">View Resume &nearr;</a>
-    </nav>
-  </header>
+<style>
+.top{position:sticky;top:0;z-index:50;background:#fff;transition:background .5s,color .5s}
+.top .w{display:flex;align-items:center;gap:28px;height:68px}
+.top b{font:800 23px Gabarito,system-ui,sans-serif;margin-right:auto;letter-spacing:-.02em}.top b a{text-decoration:none}
+.top nav a{text-decoration:none;font-weight:500;padding:12px 0}.top nav{display:flex;gap:26px}.top nav a:hover{text-decoration:underline}
+#prog{position:absolute;left:0;right:0;bottom:0;height:3px;background:currentColor;transform:scaleX(0);transform-origin:0 0}
+@media(max-width:720px){.top nav a:not(.m){display:none}.top nav{gap:20px}}
+</style>
+<header class="top" id="top"><div class="w"><b><a href="#home">Ashish Kumar</a></b>
+<nav aria-label="Main"><a href="#play">Live apps</a><a href="#work">My products</a><a href="#jobs">Experience</a><a class="m" href="assets/Ashish_Kumar_Resume.pdf" target="_blank" rel="noopener">Resume</a><a class="m" href="#hello">Contact</a></nav></div><div id="prog" aria-hidden="true"></div></header>
 
-  <main id="main">
-    <section class="hero" id="top">
-      <div class="hero-copy">
-        <p class="availability"><span></span>Open to full-time roles and freelance projects</p>
-        <p class="intro-label">Hello, I'm Ashish Kumar</p>
-        <h1>Flutter Developer building products that work beyond the demo.</h1>
-        <p class="hero-text">I build responsive mobile, web and desktop experiences with clean architecture, practical workflows, Firebase and custom REST backends.</p>
-        <div class="hero-actions">
-          <a class="button primary" href="#projects">Explore projects</a>
-          <a class="button secondary" href="mailto:ashishkrsingh499@gmail.com">Contact me</a>
-        </div>
-        <div class="quick-links">
-          <a href="https://github.com/ashish-kumar108" target="_blank" rel="noopener">GitHub &nearr;</a>
-          <a href="https://linkedin.com/in/sanatanii-ashish" target="_blank" rel="noopener">LinkedIn &nearr;</a>
-          <span>Patna, Bihar, India</span>
-        </div>
-      </div>
+<main>
+<style>
+.hero{position:relative;overflow:clip;background:#fff}
+.hero .w{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:40px;align-items:center;min-height:min(880px,100svh - 68px);padding-block:20px 48px}
+.disc{position:absolute;width:1160px;aspect-ratio:1;border-radius:50%;left:55%;top:50%;margin-top:-580px;animation:grow 1.1s cubic-bezier(.2,.8,.2,1) both}
+@keyframes grow{from{transform:scale(0)}}
+h1{font-size:clamp(50px,7.6vw,104px);font-weight:900}
+h1 span{display:block;overflow:clip;padding-bottom:.14em;margin-bottom:-.14em}
+h1 span>i{font-style:normal;display:inline-block;animation:up .8s cubic-bezier(.2,.9,.2,1) both}h1 span+span>i{animation-delay:.1s}
+h1 b{font-weight:inherit;display:inline-block;white-space:pre}h1 b u{text-decoration:none;display:inline-block;animation:up .55s calc(var(--i)*28ms) cubic-bezier(.2,.9,.2,1) both}
+@keyframes up{from{transform:translateY(112%)}}
+.hero p{font-size:20px;max-width:28em;margin:24px 0 30px}
+.acts{display:flex;flex-wrap:wrap;gap:12px}
+.dev{justify-self:center;width:min(336px,100%);perspective:1300px;animation:rise 1.1s .1s cubic-bezier(.2,.9,.25,1) both}
+@keyframes rise{from{transform:translateY(75vh) rotate(9deg)}}
+.phone{background:#0B0E14;border-radius:50px;padding:11px;box-shadow:0 36px 60px -18px rgba(20,22,43,.6);transform:rotateX(var(--x,0deg)) rotateY(var(--y,0deg));transition:transform .25s ease-out}
+.scr{position:relative;overflow:hidden;border-radius:39px;background:#F5F6FB;color:#1B1D45;height:536px;padding:22px 17px 0;font-size:14px;line-height:1.35}
+.scr h2{font-size:26px;letter-spacing:-.01em}
+#body{animation:swap .5s cubic-bezier(.2,.8,.2,1)}@keyframes swap{from{transform:translateX(100%)}}
+.scr button{font-family:Onest,sans-serif;cursor:pointer}
+.tabs{display:flex;gap:7px;margin:13px 0}
+.tabs button{flex:1;min-height:44px;border-radius:12px;border:1px solid #D9DCEB;background:#fff;color:inherit;font-weight:600;font-size:13px;padding:0}
+.tabs [aria-pressed=true]{background:var(--navy);color:#fff}
+.sum{display:grid;grid-template-columns:1fr 1fr;background:var(--navy);color:#fff;border-radius:18px;padding:13px 17px;margin-bottom:13px}
+.sum b{display:block;font:800 29px/1.1 Gabarito,sans-serif;color:var(--gold);font-variant-numeric:tabular-nums}
+.seats{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.seats button{aspect-ratio:1;border-radius:13px;border:1.5px solid #C5C9E0;background:#fff;color:#1B1D45;font-weight:700;font-size:16px;padding:0;transition:background .25s,transform .15s}
+.scr button:active{transform:scale(.94)}
+.seats .paid{background:var(--gold);border-color:var(--gold)}.seats .due{background:#FFE9B3;border-color:#F0B429}
+.now{animation:bump .5s}@keyframes bump{40%{transform:scale(1.28)}}
+.key{display:flex;gap:14px;margin-top:11px;font-size:13px}.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:4px;margin-right:6px;vertical-align:-1px;background:#fff;box-shadow:inset 0 0 0 1.5px #C5C9E0}
+.key span:nth-child(2)::before{background:var(--gold);box-shadow:none}.key span:nth-child(3)::before{background:#FFE9B3;box-shadow:inset 0 0 0 1.5px #F0B429}
+.sheet{position:absolute;inset:auto 0 0;background:#fff;border-radius:26px 26px 39px 39px;padding:20px 18px 22px;box-shadow:0 -12px 40px rgba(20,22,43,.25);transform:translateY(115%);visibility:hidden;transition:transform .35s cubic-bezier(.2,.9,.25,1),visibility .35s}
+.sheet.on{transform:none;visibility:visible}.sheet h3{font-size:24px}.scr .sheet p{margin:5px 0 13px;font-size:15px}
+.sheet div{display:flex;gap:8px}.sheet button{flex:1;min-height:48px;border-radius:13px;border:0;font-weight:600;font-size:15px;background:var(--navy);color:#fff}.sheet button+button{background:#E8EAF5;color:#1B1D45;flex:.6}
+.say{position:absolute;left:15px;right:15px;bottom:16px;background:#0F6B4C;color:#fff;border-radius:14px;padding:12px 15px;font-weight:600;transform:translateY(90px);transition:transform .35s}.say.on{transform:none}
+.tok{background:#06352A;color:#fff;border-radius:20px;padding:16px 18px;margin-bottom:12px}.tok em{font-style:normal;color:#8FE8CB}.tok b{display:block;font:900 66px/1 Gabarito,sans-serif;color:#2BE0AE;animation:up .45s}.tok div{overflow:hidden}.tok strong{font-size:19px}
+.big{width:100%;min-height:50px;border:0;border-radius:14px;background:#0B7F5F;color:#fff;font-weight:600;font-size:16px;margin-top:14px}
+.row{display:flex;align-items:center;gap:12px;background:#fff;border:1px solid #DDE0EC;border-radius:15px;padding:9px 12px;margin-bottom:8px;min-height:62px}.row>b{font:800 21px Gabarito,sans-serif;width:36px}.row span{flex:1}.row small{display:block;font-size:13px;color:#565A78}
+.row button{border:0;border-radius:11px;min-height:44px;padding:0 13px;background:#A5230B;color:#fff;font-weight:600;font-size:14px}.row i{font-style:normal;font-weight:700;color:#0B6B4C;padding-right:6px}
+.fin{position:absolute;left:-22px;top:-22px;width:44px;height:44px;border-radius:50%;background:rgba(20,22,43,.28);border:2px solid #fff;pointer-events:none;opacity:0;transition:transform .65s cubic-bezier(.4,0,.2,1),opacity .3s,scale .15s;z-index:5}.fin.on{opacity:1}.fin.hit{scale:.65}
+.pickb{position:relative;display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:20px}
+.pickb button{min-height:44px;padding:0 15px;border-radius:12px;border:0;background:#fff;color:var(--ink);font:600 15px Onest,sans-serif;cursor:pointer}.pickb [aria-pressed=true],.pickb #hold{background:var(--ink);color:#fff}
+.hint{position:relative;text-align:center;font-weight:600;font-size:15px!important;margin:10px auto 0!important}
+@media(max-width:860px){.hero .w{grid-template-columns:minmax(0,1fr);gap:40px}.disc{left:50%;margin-left:-480px;top:auto;bottom:-330px;margin-top:0;width:960px}.hero p{font-size:18px;margin:18px 0 24px}}
+</style>
+<section class="hero" id="home"><div id="discs" aria-hidden="true"></div><div class="w">
+<div><h1><span><i>Your <b id="word">library,</b></i></span><span><i>one app.</i></span></h1>
+<p>I'm Ashish, a Flutter developer. I turn registers, diaries and WhatsApp lists into apps that owners run from a phone.</p>
+<div class="acts"><a class="btn" href="#hello">Tell me your idea</a><a class="btn line" href="#play">See my work</a></div>
+<div class="proof"><a href="#selorize"><b>5K+</b><span>downloads<br>Selorize</span></a><a href="#play"><b>4.8</b><span>Play Store rating<br>RentMeter</span></a></div></div>
+<div class="dev"><div class="phone" id="tilt"><div class="scr" id="app" role="group" aria-label="Working demo app">
+<div id="body"></div>
+<div class="sheet" id="sheet" role="dialog" aria-label="Seat"><h3 id="st"></h3><p id="sp"></p><div><button id="yes"></button><button id="no">Close</button></div></div>
+<div class="say" id="say"></div><div class="fin" id="fin" aria-hidden="true"></div>
+</div></div>
+<div class="pickb"><button data-b="library">Library</button><button data-b="clinic">Clinic</button><button data-b="rentals">Rentals</button><button id="hold">Pause</button></div>
+<p class="hint">Tap the screen, it works. Sample data.</p></div>
+</div></section>
 
-      <aside class="delivery-card" aria-label="Development capabilities">
-        <div class="delivery-top">
-          <p>Product delivery</p>
-          <span>Flutter</span>
-        </div>
-        <div class="delivery-count"><strong>15+</strong><span>Flutter products across consumer, service and operations workflows</span></div>
-        <div class="delivery-flow" aria-hidden="true">
-          <div><i>01</i><b>Mobile</b><small>Android apps</small></div>
-          <em></em>
-          <div><i>02</i><b>Web</b><small>Responsive builds</small></div>
-          <em></em>
-          <div><i>03</i><b>Desktop</b><small>Windows tools</small></div>
-        </div>
-        <div class="delivery-stack"><span>Firebase + REST APIs</span><span>Testing + release builds</span></div>
-      </aside>
-    </section>
+<style>
+.app1{overflow:clip;color:#fff;background:#A50F14}.app2{background:#5BD074;color:var(--ink)}
+.app1 .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:50px;align-items:center;min-height:min(860px,100svh - 68px);padding-block:80px}
+.app2 .w{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.app2 .fan{order:-1}
+.app1 h2{font-size:clamp(40px,5vw,62px)}
+.fig{font:900 clamp(132px,18vw,250px)/.86 Gabarito,sans-serif;letter-spacing:-.055em;margin:22px 0 16px -.03em;font-variant-numeric:tabular-nums}
+.stars{position:relative;display:inline-block;font-size:38px;line-height:1;letter-spacing:4px;color:rgba(255,255,255,.3);margin-bottom:12px}.stars::before{content:"★★★★★"}.stars::after{content:"★★★★★";position:absolute;left:0;top:0;width:96%;overflow:hidden;white-space:nowrap;color:var(--gold);transition:width 1.5s .2s cubic-bezier(.2,.8,.2,1)}
+.rv0 .stars::after{width:0}
+.app1 strong{display:block;font:700 25px/1.25 Gabarito,sans-serif;margin-bottom:12px}
+.app1 p{max-width:30em;font-size:18px;margin-bottom:26px}.app1 .btn{background:#fff;color:#8C0B10}.app2 .btn{background:var(--ink);color:#fff}.app1 .note{font-size:14px;margin:18px 0 0}
+.fan{position:relative;height:580px;--f:1}
+.fan img{position:absolute;left:50%;top:50%;width:264px;height:500px;margin:-250px 0 0 -132px;object-fit:cover;object-position:top;border:9px solid #0B0E14;border-radius:38px;background:#fff;box-shadow:0 30px 50px -16px rgba(0,0,0,.5)}
+.fan img:nth-child(1){transform:translateX(calc(var(--f)*-62%)) rotate(calc(var(--f)*-11deg)) scale(.88)}.fan img:nth-child(2){transform:translateX(calc(var(--f)*62%)) rotate(calc(var(--f)*11deg)) scale(.88)}.fan img:nth-child(3){transform:translateY(calc((1 - var(--f))*60px))}
+.proof{display:flex;flex-wrap:wrap;gap:14px 34px;margin-top:38px}.proof a{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:48px}.proof b{font:900 44px/1 Gabarito,sans-serif;letter-spacing:-.03em}.proof span{font-size:15px;line-height:1.3;font-weight:500}.proof a:hover span{text-decoration:underline}
+@media(max-width:1000px){.fan img{width:210px;height:394px;margin:-197px 0 0 -105px}.fan{height:520px}}
+@media(max-width:860px){.app1 .w{grid-template-columns:minmax(0,1fr);padding-block:64px 40px;gap:20px}.app2 .fan{order:0}.fan{height:400px}.fan img{width:176px;height:332px;margin:-166px 0 0 -88px;border-width:7px;border-radius:28px}.proof{gap:10px 24px;margin-top:26px}.proof b{font-size:36px}.proof span{font-size:14px}}
+</style>
+<section class="app1" id="play"><div class="w"><div><h2 class="rv">RentMeter</h2><div class="fig" data-to="4.8">4.8</div><div class="stars" role="img" aria-label="4.8 out of 5 stars"></div><strong>on Google Play from 18 reviews, 1K+ downloads</strong><p>Landlords and PG owners track rooms, tenants, rent and receipts. I lead its delivery on Android, web and Windows at DiziSpark Technologies.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.rentmeter.owner" target="_blank" rel="noopener">Open RentMeter</a><p class="note">Checked on 30 December 2026.</p></div>
+<div class="fan"><img src="assets/rentmeter-reports.webp" alt="RentMeter reports screen"><img src="assets/rentmeter-tenant.webp" alt="RentMeter tenant home screen"><img src="assets/rentmeter-home.webp" alt="RentMeter owner home screen"></div></div></section>
+<section class="app1 app2" id="selorize"><div class="w"><div><h2 class="rv">Selorize</h2><div class="fig" data-to="5" data-end="K+">5K+</div><strong>downloads on Google Play</strong><p>People sell a used phone from home. At TechCanOpus I built the seller flow, from device details to price and pickup.</p><a class="btn" href="https://play.google.com/store/apps/details?id=com.selorize.app" target="_blank" rel="noopener">Open Selorize</a><p class="note">Checked on 30 December 2026.</p></div>
+<div class="fan"><img src="assets/selorize-brands.webp" alt="Selorize brand list" loading="lazy"><img src="assets/selorize-models.webp" alt="Selorize model list" loading="lazy"><img src="assets/selorize-home.webp" alt="Selorize home screen" loading="lazy"></div></div></section>
 
-    <section class="summary-bar" aria-label="Core strengths">
-      <div><strong>Cross-platform</strong><span>Mobile, web and desktop</span></div>
-      <div><strong>Backend-ready</strong><span>Firebase and REST services</span></div>
-      <div><strong>Product-focused</strong><span>Role-based real workflows</span></div>
-      <div><strong>Release-ready</strong><span>Testing, debugging and builds</span></div>
-    </section>
+<style>
+.pin{position:relative;transition:background .6s,color .6s}
+.pin>.w{position:sticky;top:68px;height:calc(100svh - 68px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:50px;align-items:center;overflow:visible}
+.says{position:relative;height:340px}
+.says>div{position:absolute;inset:0;display:flex;flex-direction:column;justify-content:center;opacity:0;transform:translateY(50px);transition:opacity .35s,transform .6s cubic-bezier(.2,.8,.2,1)}
+.says>.was{transform:translateY(-50px)}.says>.on{opacity:1;transform:none;transition-delay:.12s}
+.says h2{margin-bottom:18px}.says p{font-size:20px;max-width:27em}.says .app{font-weight:700;font-size:18px;margin-bottom:10px}
+.bar{position:absolute;left:0;bottom:26px;display:flex;gap:7px}.bar i{width:34px;height:5px;border-radius:3px;background:currentColor;opacity:.28;transition:opacity .3s}.bar .on{opacity:1}
+.cam{perspective:1500px;display:grid;place-items:center;height:100%}
+.flip{position:relative;height:min(690px,86%);aspect-ratio:.506;transform-style:preserve-3d;will-change:transform}
+.flip>*{position:absolute;inset:0;border-radius:44px;background:#0B0E14}
+.flip .edge{background:#2A2F3D}
+.face{-webkit-backface-visibility:hidden;backface-visibility:hidden;padding:10px}
+.face img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;border-radius:35px}
+.story{background:var(--bg,var(--navy));color:var(--fg,#fff)}
+@media(max-width:860px){.pin>.w{grid-template-columns:minmax(0,1fr);grid-template-rows:236px minmax(0,1fr);gap:0}.says{height:236px}.says>div{justify-content:flex-start;padding-top:24px}.says h2{font-size:34px;margin-bottom:10px}.says p{font-size:16.5px;line-height:1.5}.says .app{font-size:15px;margin-bottom:6px}.bar{bottom:14px;left:50%;transform:translateX(-50%)}.flip{height:min(560px,88%);align-self:start;margin-top:8px}.flip>*{border-radius:32px}.face{padding:7px}.face img{border-radius:26px}}
+</style>
+<section class="pin story" id="work" style="height:620vh"><div class="w"><div class="says" id="says"></div>
+<div class="cam" aria-hidden="true"><div class="flip" id="flip"></div></div><div class="bar" aria-hidden="true"></div></div></section>
 
-    <section class="section" id="projects">
-      <header class="section-heading">
-        <div><p class="section-kicker">Selected projects</p><h2>Products with real users, roles and workflows.</h2></div>
-        <p>Published apps and source-backed projects across property management, service operations, resale, education, wellness and utility experiences.</p>
-      </header>
+<style>
+.make{background:#fff;color:var(--ink)}
+.mock{position:relative;height:min(600px,82%);aspect-ratio:.52;border-radius:44px;background:#0B0E14;padding:11px}
+.mock>div{position:relative;height:100%;border-radius:34px;overflow:hidden;background:#EEF0F8}
+.mock b,.mock i{position:absolute;display:block;transition:all .7s calc(var(--d,0)*60ms) cubic-bezier(.2,.8,.2,1)}
+.mock .bub{font:500 14px/1.35 Onest,sans-serif;padding:11px 14px;border-radius:16px 16px 16px 4px;background:#fff;left:7%;max-width:74%}.mock .bub.me{left:auto;right:7%;background:#CFF3DF;border-radius:16px 16px 4px 16px}
+.mock .bub{opacity:0;transform:translateX(-120%)}.mock .bub.me{transform:translateX(120%)}.s0 .bub.bub{opacity:1;transform:none}
+.mock i{border-radius:10px;border:2px dashed #8B90AE;opacity:0;transform:scale(.4)}
+.s1 i,.s2 i,.s3 i{opacity:1;transform:none}
+.s2 i,.s3 i{border:0 solid transparent;background:var(--c)}
+.mock .done{left:7%;right:7%;bottom:5%;background:#0F6B4C;color:#fff;font:700 clamp(13px,1.2vw,16px)/1.3 Onest,sans-serif;text-align:center;padding:14px 4px;white-space:nowrap;border-radius:14px;transform:translateY(200%)}.s3 .done{transform:none}
+@media(max-width:860px){.mock{height:min(470px,88%);align-self:start;margin-top:8px;border-radius:34px;padding:8px}.mock>div{border-radius:27px}.mock .bub{font-size:13px}}
+</style>
+<section class="pin make" id="how-it-goes" style="height:380vh"><div class="w"><div class="says" id="says2"></div>
+<div class="cam" aria-hidden="true"><div class="mock s0" id="mock"><div>
+<b class="bub" style="top:8%">I run a library. Everything is in a register.</b><b class="bub me" style="top:27%;--d:3">How many seats and shifts?</b><b class="bub" style="top:43%;--d:6">60 seats, 3 shifts. Fees are the problem.</b><b class="bub me" style="top:62%;--d:9">Got it. I'll start with seats and fees.</b>
+<span id="blocks"></span><b class="done">Live on Play Store</b></div></div></div><div class="bar" aria-hidden="true"></div></div></section>
 
-      <article class="rentmeter-card">
-        <div class="rentmeter-overview">
-          <span class="featured-label">Published product</span>
-          <h3>RentMeter</h3>
-          <p class="project-type">Property & Rent Management Ecosystem</p>
-          <p>A connected Flutter suite for property owners, tenants and administrators, powered by shared Firebase services and role-aware workflows.</p>
-          <div class="tech-row"><span>Flutter</span><span>Firebase</span><span>Android</span><span>Windows</span></div>
-          <a class="project-link inverse" href="https://play.google.com/store/apps/details?id=com.rentmeter.owner" target="_blank" rel="noopener">View Owner App on Play Store &nearr;</a>
-        </div>
-        <div class="role-list">
-          <div><span>01</span><h4>Owner App</h4><p>Properties, rooms, tenants, occupancy, rent, expenses, receipts, reminders and reports.</p></div>
-          <div><span>02</span><h4>User App</h4><p>Rental details, dues, payment history, receipts, reminders, notifications and support.</p></div>
-          <div><span>03</span><h4>Admin App</h4><p>Platform oversight, subscriptions, payments, analytics, audit logs and role-based access.</p></div>
-        </div>
-      </article>
+<style>
+.more{background:#fff;padding-block:100px}
+.more ul{list-style:none;padding:0;margin-top:44px;border-top:2px solid var(--ink)}
+:root{interpolate-size:allow-keywords}.more details::details-content{height:0;overflow:clip;transition:height .4s cubic-bezier(.2,.8,.2,1),content-visibility .4s allow-discrete}.more details[open]::details-content{height:auto}
+.more details{border-bottom:2px solid var(--ink)}
+.more summary{display:flex;align-items:baseline;gap:20px;cursor:pointer;padding:20px 0;list-style:none;transition:padding .25s}
+.more summary::-webkit-details-marker{display:none}
+.more summary b{font:800 clamp(26px,3.8vw,42px)/1.1 Gabarito,sans-serif;letter-spacing:-.02em}
+.more summary span{margin-left:auto;text-align:right;color:#4A4D66}
+.more summary::after{content:"+";font:700 32px/1 Gabarito,sans-serif;width:24px;text-align:center;transition:transform .25s}
+.more details[open] summary::after{transform:rotate(45deg)}
+@media(hover:hover){.more summary:hover{padding-left:18px}}
+.more details div{padding:0 0 26px;max-width:42em}.more details a{display:inline-block;font-weight:600;margin:12px 22px 0 0;padding-block:6px}
+@media(max-width:600px){.more summary span{display:none}.more summary::after{margin-left:auto}.more{padding-block:72px}}
+</style>
+<section class="more"><div class="w"><h2 class="rv">More things I've built</h2><ul id="list"></ul></div></section>
 
-      <div class="project-grid">
-        <article class="project-card accent-card">
-          <div class="project-index">02 <span>Published</span></div>
-          <h3>Selorize</h3>
-          <p>Cashify-style resale experience with product evaluation, listing flows and Firebase-powered user journeys.</p>
-          <div class="tech-row"><span>Flutter</span><span>Firebase</span><span>Product UX</span></div>
-          <a class="project-link" href="https://play.google.com/store/apps/details?id=com.selorize.app" target="_blank" rel="noopener">View on Play Store &nearr;</a>
-        </article>
+<style>
+.jobs{background:var(--navy);color:#fff;padding-block:100px}
+.jobs ol::before,.jobs ol::after{content:"";position:absolute;left:0;top:8px;bottom:0;width:4px;border-radius:2px;background:#3A3D78}.jobs ol::after{background:var(--gold);transform:scaleY(var(--p,1));transform-origin:0 0}
+.jobs ol{position:relative;list-style:none;padding:0 0 0 30px;margin-top:50px;display:grid;gap:44px}
+.jobs li{display:grid;grid-template-columns:minmax(0,.55fr) minmax(0,1fr);gap:8px 50px}
+.jobs time{font:700 22px/1.3 Gabarito,sans-serif;color:var(--gold)}
+.jobs h3{font-size:30px;margin-bottom:4px}.jobs p{max-width:38em;color:#DEE0F2}.jobs h3+p{color:#fff;font-weight:600;margin-bottom:8px}
+.tools{margin-top:64px;padding-top:34px;border-top:1px solid #4B4E86;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:26px 40px}
+.tools h3{font-size:21px;margin-bottom:6px;letter-spacing:0}
+@media(max-width:720px){.jobs li{grid-template-columns:minmax(0,1fr)}.jobs{padding-block:72px}}
+</style>
+<section class="jobs" id="jobs"><div class="w"><h2 class="rv">Where I've worked</h2><ol>
+<li><time>Aug 2025 to Feb 2026, and since Sep 2026</time><div><h3>Flutter Developer</h3><p>DiziSpark Technologies, remote</p><p>Built client apps with Firebase and REST APIs. Came back in September to lead RentMeter across three platforms.</p></div></li>
+<li><time>Mar 2026 to Aug 2026</time><div><h3>App and Flutter Developer</h3><p>TechCanOpus Professus LLP, Delhi</p><p>Built the Selorize seller flow and two connected repair apps for Sahubyte, with 32 automated tests.</p></div></li>
+<li><time>May 2025 to Jul 2025</time><div><h3>Android Developer Intern</h3><p>Brainybeam Info-Tech, Ahmedabad</p><p>Updated Android screens and fixed defects.</p></div></li>
+<li><time>2022 to 2026</time><div><h3>B.Tech, Computer Engineering</h3><p>Marwadi University, Rajkot</p></div></li></ol>
+<p style="margin-top:44px"><a class="btn" style="background:var(--gold);color:var(--ink)" href="assets/Ashish_Kumar_Resume.pdf" target="_blank" rel="noopener">Open my resume (PDF)</a></p>
+<div class="tools"><div><h3>Apps</h3><p>Flutter, Dart, Java, Riverpod, BLoC, GetX, Provider</p></div><div><h3>Backend</h3><p>Node.js, Express, PHP, REST APIs, Firebase</p></div><div><h3>Web</h3><p>React, Next.js, TypeScript, HTML, CSS, JavaScript</p></div><div><h3>Data and payments</h3><p>PostgreSQL, MySQL, MongoDB, SQLite, Firestore, Razorpay</p></div></div>
+</div></section>
 
-        <article class="project-card">
-          <div class="project-index">03 <span>Service ecosystem</span></div>
-          <h3>Sahubyte User + Vendor</h3>
-          <p>Connected repair-service apps: customers create device-service requests while vendors accept work, manage job cards and list required parts.</p>
-          <div class="tech-row"><span>Flutter</span><span>REST APIs</span><span>MVVM</span></div>
-          <div class="project-links"><a class="project-link" href="https://github.com/ashish-kumar108/sahubyte_user" target="_blank" rel="noopener">User GitHub &nearr;</a><a class="project-link" href="https://github.com/ashish-kumar108/sahubyte_vendor" target="_blank" rel="noopener">Vendor GitHub &nearr;</a></div>
-        </article>
+<style>
+.hello{background:var(--gold);padding-block:100px 60px}
+.hello h2{font-size:clamp(44px,7.4vw,96px);font-weight:900}
+.ask{font:700 24px/1.3 Gabarito,sans-serif;margin:44px 0 14px}
+.pick{display:flex;flex-wrap:wrap;gap:10px}
+.pick button{min-height:50px;padding:0 20px;border-radius:14px;border:2px solid var(--ink);background:none;color:var(--ink);font:600 17px Onest,sans-serif;cursor:pointer}
+.pick [aria-pressed=true]{background:var(--ink);color:#fff}
+.msg{background:#fff;border-radius:22px 22px 22px 4px;padding:20px 24px;margin:36px 0 22px;max-width:600px;min-height:102px;font-size:19px}@media(max-width:600px){.msg{min-height:132px}}
+.foot{display:flex;flex-wrap:wrap;gap:6px 28px;margin-top:80px;padding-top:24px;border-top:2px solid var(--ink)}.foot a{padding-block:8px}.foot span{padding-block:8px;margin-right:auto}
+</style>
+<section class="hello" id="hello"><div class="w"><h2 class="rv">Tell me your idea.</h2>
+<p class="ask" id="q1">What do you run?</p><div class="pick" id="who" role="group" aria-labelledby="q1"></div>
+<p class="ask" id="q2">How do you manage it today?</p><div class="pick" id="how" role="group" aria-labelledby="q2"></div>
+<p class="msg" id="msg"></p>
+<div class="acts"><a class="btn" id="wa" target="_blank" rel="noopener" href="https://wa.me/917488072501">Send on WhatsApp</a><a class="btn line" id="em" href="mailto:ashishkrsingh499@gmail.com">Send by email</a></div>
+<footer class="foot"><span>Ashish Kumar, Shahdol, Madhya Pradesh</span><a href="tel:+917488072501">+91 74880 72501</a><a href="mailto:ashishkrsingh499@gmail.com">ashishkrsingh499@gmail.com</a><a href="https://github.com/ashish-kumar108" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/sanatanii-ashish" target="_blank" rel="noopener">LinkedIn</a><a href="assets/Ashish_Kumar_Resume.pdf" target="_blank" rel="noopener">Resume</a></footer>
+</div></section>
+</main>
 
-        <article class="project-card">
-          <div class="project-index">04 <span>Full-stack</span></div>
-          <h3>Suraksha Setu</h3>
-          <p>Coaching-institute platform with authentication and separate student, instructor and admin workflows.</p>
-          <div class="tech-row"><span>Flutter</span><span>PHP</span><span>MySQL</span><span>REST API</span></div>
-          <a class="project-link" href="https://github.com/ashish-kumar108/suraksha-setu-flutter" target="_blank" rel="noopener">View GitHub &nearr;</a>
-        </article>
+<script>
+{
+const $=i=>document.getElementById(i), all=q=>[...document.querySelectorAll(q)], G='https://github.com/ashish-kumar108/';
+const calm=matchMedia('(prefers-reduced-motion:reduce)').matches, wait=t=>new Promise(r=>setTimeout(r,t)), inr=n=>'₹'+n.toLocaleString('en-IN');
+const app=$('app'), body=$('body');
 
-        <article class="project-card soft-card">
-          <div class="project-index">05 <span>Health-tech</span></div>
-          <h3>Diet & Nutrition</h3>
-          <p>Nutrition tracking with meal discovery, API-backed food data and chart-based progress insights.</p>
-          <div class="tech-row"><span>Flutter</span><span>REST API</span><span>Charts</span></div>
-          <a class="project-link" href="https://github.com/ashish-kumar108/diet-and-nutrition-flutter" target="_blank" rel="noopener">View GitHub &nearr;</a>
-        </article>
+/* Hero: three small working apps */
+const FEE=800; let shift, shifts, seat, last, queue, seen, rooms, timer;
+const say=t=>{$('say').textContent=t;$('say').classList.add('on');clearTimeout(timer);timer=setTimeout(()=>$('say').classList.remove('on'),1900)};
+const sum=(a,b,c,d)=>`<div class="sum"><div><b>${a}</b>${b}</div><div><b>${c}</b>${d}</div></div>`;
+const shut=()=>$('sheet').classList.remove('on');
+const biz={
+ library:{word:'library,',col:'#FFB81C',auto:['[data-n="13"]','#yes','[data-n="3"]','#yes'],
+  reset(){shift='Morning';last=0;shifts={Morning:{paid:[1,2,6,9,14,18,20],due:[3,11]},Afternoon:{paid:[4,7,8,15,16],due:[12,19]},Evening:{paid:[2,5,10,11,13,17],due:[6]}}},
+  draw(){const s=shifts[shift];return `<h2>Study library</h2><div class="tabs">${Object.keys(shifts).map(k=>`<button data-s="${k}" aria-pressed="${k===shift}">${k}</button>`).join('')}</div>`
+   +sum(20-s.paid.length-s.due.length,'seats free',inr(s.paid.length*FEE),'collected')
+   +`<div class="seats">${Array.from({length:20},(_,i)=>{const n=i+1,c=s.paid.includes(n)?'paid':s.due.includes(n)?'due':'';return `<button data-n="${n}" class="${c}${n===last?' now':''}" aria-label="Seat ${n}, ${c==='due'?'fee due':c||'free'}">${n}</button>`}).join('')}</div><div class="key"><span>Free</span><span>Paid</span><span>Fee due</span></div>`},
+  tap(d,own){if(d.s){shift=d.s;last=0;shut();return 1}
+   if(d.n){seat=+d.n;const s=shifts[shift],p=s.paid.includes(seat),u=s.due.includes(seat);
+    $('st').textContent=`Seat ${seat}, ${shift.toLowerCase()}`;$('sp').textContent=p?'Fee paid for this month.':u?`${inr(FEE)} is due from this member.`:`This seat is free. Plan, ${inr(FEE)} a month.`;
+    $('yes').textContent=p?'Free this seat':u?'Mark as paid':'Add a member';$('say').classList.remove('on');$('sheet').classList.add('on');
+    if(own){$('yes').focus({preventScroll:true});app.scrollIntoView({block:'nearest'})}}}},
+ clinic:{word:'clinic,',col:'#25CFA0',auto:['#call','#call','#call'],
+  reset(){seen=6;queue=[['Meena','Follow-up'],['Rohit','New visit'],['Farhan','Report'],['Kavita','New visit'],['Suresh','Follow-up']]},
+  draw(){const [n,v]=queue[0];return `<h2>Clinic queue</h2><div class="tok" style="margin-top:14px"><em>Now with the doctor</em><div><b>${seen+1}</b></div><strong>${n}</strong><br>${v}</div>`
+   +queue.slice(1,4).map(([a,b],i)=>`<div class="row"><b>${seen+2+i}</b><span>${a}<small>${b}</small></span></div>`).join('')+'<button class="big" id="call">Call next patient</button>'},
+  tap(d,own,id){if(id==='call'){queue.push(queue.shift());seen++;say(`Token ${seen+1}, ${queue[0][0]}, please come in`);return 1}}},
+ rentals:{word:'rentals,',col:'#FF6B45',auto:['[data-r="1"]','[data-r="3"]'],
+  reset(){rooms=[[101,'Aman',6500,1],[102,'Priya',6500,0],[103,'Vikas',7200,1],[104,'Neha',5800,0]]},
+  draw(){const p=rooms.filter(r=>r[3]).reduce((a,r)=>a+r[2],0),t=rooms.reduce((a,r)=>a+r[2],0);
+   return `<h2>December rent</h2><div style="height:14px"></div>`+sum(inr(p),'collected',inr(t-p),'still due')+rooms.map((r,i)=>`<div class="row"><b>${r[0]}</b><span>${r[1]}<small>${inr(r[2])}</small></span>${r[3]?'<i>Paid</i>':`<button data-r="${i}" aria-label="Collect rent from ${r[1]}">Collect</button>`}</div>`).join('')},
+  tap(d){if(d.r){const r=rooms[d.r];r[3]=1;say(`${inr(r[2])} received from ${r[1]}`);return 1}}}
+};
+let cur, auto=!calm, run=0, own=true;
+const draw=()=>{const f=body.contains(document.activeElement)&&document.activeElement.dataset,h=document.activeElement?.id;body.innerHTML=biz[cur].draw();
+  if(f){const k=Object.keys(f)[0];(h==='call'?$('call'):k&&body.querySelector(`[data-${k}="${f[k]}"]`))?.focus({preventScroll:true})}};
+const show=k=>{if(cur!==k){const d=document.createElement('div');d.className='disc';d.style.background=biz[k].col;$('discs').append(d);while($('discs').children.length>2)$('discs').firstChild.remove();
+    if(cur)$('word').innerHTML=[...biz[k].word].map((c,i)=>`<u style="--i:${i}">${c}</u>`).join('')}
+  cur=k;biz[k].reset();shut();$('say').classList.remove('on');draw();body.style.animation='none';body.offsetWidth;body.style.animation='';
+  all('[data-b]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.b===k))};
+app.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  if(b.id==='no')return shut();
+  if(b.id==='yes'){const s=shifts[shift],drop=k=>s[k]=s[k].filter(n=>n!==seat);
+    if(s.paid.includes(seat)){drop('paid');say(`Seat ${seat} is free again`)}else if(s.due.includes(seat)){drop('due');s.paid.push(seat);say(`${inr(FEE)} collected for seat ${seat}`)}else{s.due.push(seat);say(`Seat ${seat} booked. Fee is due.`)}
+    last=seat;shut();draw();if(own)body.querySelector(`[data-n="${seat}"]`)?.focus({preventScroll:true});return}
+  if(biz[cur].tap(b.dataset,own,b.id))draw()});
+app.addEventListener('keydown',e=>{if(e.key==='Escape')shut()});
 
-        <article class="project-card">
-          <div class="project-index">06 <span>Wellness</span></div>
-          <h3>MindEase</h3>
-          <p>Mindfulness experience with guided sessions, daily progress and Firebase-backed user journeys.</p>
-          <div class="tech-row"><span>Flutter</span><span>Firebase</span><span>Audio UX</span></div>
-          <a class="project-link" href="https://github.com/ashish-kumar108/mindease-flutter" target="_blank" rel="noopener">View GitHub &nearr;</a>
-        </article>
+/* The demo plays itself until someone touches it */
+let seenHero=true; const heroEye=new IntersectionObserver(e=>seenHero=e[0].isIntersecting,{threshold:.15});heroEye.observe($('home'));
+const label=()=>$('hold').textContent=auto?'Pause':'Play';
+const stop=()=>{auto=false;run++;$('fin').classList.remove('on');label()};
+const press=async(q,id)=>{const el=app.querySelector(q);if(!el)return;let x=el.offsetWidth/2,y=el.offsetHeight/2,n=el;while(n&&n!==app){x+=n.offsetLeft;y+=n.offsetTop;n=n.offsetParent}
+  const f=$('fin');f.classList.add('on');f.style.transform=`translate(${x}px,${y}px)`;await wait(720);if(id!==run)return;f.classList.add('hit');await wait(130);f.classList.remove('hit');if(id!==run)return;
+  own=false;app.querySelector(q)?.click();own=true};
+const play=async()=>{const id=++run;while(id===run){for(const q of biz[cur].auto){await wait(1000);while(!seenHero||document.hidden)await wait(400);if(id!==run)return;await press(q,id)}
+  await wait(2000);if(id!==run)return;$('fin').classList.remove('on');const k=Object.keys(biz);show(k[(k.indexOf(cur)+1)%k.length])}};
+app.addEventListener('pointerdown',()=>auto&&stop());app.addEventListener('keydown',()=>auto&&stop());
+all('[data-b]').forEach(b=>b.onclick=()=>{show(b.dataset.b);if(auto)play()});
+$('hold').onclick=()=>{if(auto)stop();else{auto=true;label();show(cur);play()}};
+show('library');label();if(auto)play();
+if(!calm&&matchMedia('(hover:hover)').matches){$('home').onpointermove=e=>{const t=$('tilt').style;t.setProperty('--y',(e.clientX/innerWidth-.5)*16+'deg');t.setProperty('--x',(.5-e.clientY/innerHeight)*12+'deg')};$('home').onpointerleave=()=>$('tilt').removeAttribute('style')}
 
-        <article class="project-card">
-          <div class="project-index">07 <span>Content</span></div>
-          <h3>VedPath</h3>
-          <p>Scriptures, quizzes, naam jap modules, temples, saints, festivals and daily spiritual content.</p>
-          <div class="tech-row"><span>Flutter</span><span>Firebase</span><span>Content UX</span></div>
-          <a class="project-link" href="https://github.com/ashish-kumar108/vedpath" target="_blank" rel="noopener">View GitHub &nearr;</a>
-        </article>
+/* Pinned scenes */
+const N=['#1A1B47','#fff'],M=['#D8F5EA','#14162B'];
+const scenes=[
+ ['Seatora, library app in Flutter','Every seat on one screen','The owner sees who is in, who has booked and which seats are free, for every floor and shift.','seatora-seats',N],
+ ['Seatora, library app in Flutter','A new member in one form','Seat, shift, plan and first payment go in together. Nothing to copy later.','seatora-add',N],
+ ['Seatora, library app in Flutter','A QR card for check in','Members scan in. The owner collects fees and sends reminders from the same card.','seatora-card',N],
+ ['Arogyx, clinic web app in Next.js','The doctor knows who is next','Token, age, visit type and allergies show before the patient walks in.','arogyx-home',M],
+ ['Arogyx, clinic web app in Next.js','A live queue at the desk','Reception moves each patient from waiting to done, and can pause the queue.','arogyx-queue',M],
+ ['Arogyx, clinic web app in Next.js','Patients book from home','They pick the doctor, the day and a free time. No account and no password.','arogyx-book',M]];
+const steps=[
+ ['Step 1','Tell me how you work','A call or a WhatsApp chat is enough. You explain the business, I ask the questions.'],
+ ['Step 2','See the screens first','I plan every screen with you, so changes happen before the code.'],
+ ['Step 3','Try it while I build','You use it on your own phone and tell me what feels wrong.'],
+ ['Step 4','Go live','I prepare the release, connect the backend and help you put it on the Play Store.']];
+const text=l=>l.map(s=>`<div><p class="app">${s[0]}</p><h2>${s[1]}</h2><p>${s[2]}</p></div>`).join('');
+$('says').innerHTML=text(scenes);$('says2').innerHTML=text(steps);
+const src=i=>`assets/${scenes[i][3]}.webp`;scenes.forEach((_,i)=>{new Image().src=src(i)});
+$('flip').innerHTML=[-6,-4,-2,0,2,4,6].map(z=>`<div class="edge" style="transform:translateZ(${z}px)"></div>`).join('')+`<div class="face" style="transform:translateZ(7px)"><img alt="" src="${src(0)}"></div><div class="face" style="transform:rotateY(180deg) translateZ(7px)"><img alt="" src="${src(1)}"></div>`;
+const face=all('.face img');
+$('blocks').innerHTML=[[6,7,50,6,'#1A1B47'],[6,16,88,17,'#1A1B47'],[12,20,28,5,'#FFB81C'],[56,20,30,5,'#FFB81C'],...Array.from({length:16},(_,i)=>[6+i%4*22.6,37+(i>>2)*11.5,20,9.5,[1,2,6,9,11,12].includes(i)?'#FFB81C':'#fff']),[6,86,88,8,'#F4511E']]
+  .map(([l,t,w,h,c],i)=>`<i style="left:${l}%;top:${t}%;width:${w}%;height:${h}%;--c:${c};--d:${i*.5}"></i>`).join('');
+const pin=(sec,n)=>{const b=sec.querySelector('.bar'),t=[...sec.querySelector('.says').children];b.innerHTML='<i></i>'.repeat(n);let was=-1;
+  return change=>{const r=sec.getBoundingClientRect(),p=Math.min(.9999,Math.max(0,(68-r.top)/(r.height-innerHeight+68)))*n,i=Math.floor(p);
+    if(i!==was){was=i;t.forEach((d,k)=>d.className=k===i?'on':k<i?'was':'');[...b.children].forEach((d,k)=>d.className=k===i?'on':'');change?.(i)}return p}};
+const story=$('work'), pinA=pin(story,6), pinB=pin($('how-it-goes'),4);
+const colour=i=>{story.style.setProperty('--bg',scenes[i][4][0]);story.style.setProperty('--fg',scenes[i][4][1])};
+const stage=i=>$('mock').className='mock s'+i;
 
-        <article class="project-card wide-card">
-          <div class="project-index">08 <span>Utility</span></div>
-          <h3>Weather App</h3>
-          <p>Responsive weather interface with API-powered forecasts, reusable widgets and state-driven UI.</p>
-          <div class="tech-row"><span>Flutter</span><span>REST</span><span>Responsive UI</span></div>
-          <a class="project-link" href="https://github.com/ashish-kumar108/weather-app-flutter" target="_blank" rel="noopener">View GitHub &nearr;</a>
-        </article>
-      </div>
-    </section>
+/* Everything tied to scroll runs once per frame */
+const fans=all('.fan'), secs=all('main>section'), ol=document.querySelector('.jobs ol'); let q=0;
+const paint=()=>{q=0;
+  const p=pinA(colour)-.5,i=Math.max(0,Math.floor(p)),f=p<0?0:p-i,e=Math.min(1,Math.max(0,(f-.3)/.4)),s=e*e*(3-2*e),a=Math.min(5,i),b=Math.min(5,i+1);
+  const odd=a%2,put=(k,n)=>{if(face[k].getAttribute('src')!==src(n))face[k].src=src(n)};put(odd,a);if(b!==a)put(1-odd,b);
+  const turn=a===5?900:180*(a+(calm?Math.round(s):s));
+  $('flip').style.transform=calm?`rotateY(${turn}deg)`:`rotateX(${4-8*f}deg) rotateY(${turn+(f-.5)*-14}deg) scale(${1-.12*Math.sin(Math.PI*s)})`;
+  pinB(stage);
+  if(!calm)fans.forEach(x=>{const r=x.getBoundingClientRect(),k=Math.min(1,Math.max(0,(innerHeight*1.02-r.top)/(innerHeight*.62)));x.style.setProperty('--f',1-(1-k)**2)});
+  const o=ol.getBoundingClientRect();ol.style.setProperty('--p',Math.min(1,Math.max(0,(innerHeight*.65-o.top)/o.height)));
+  const c=getComputedStyle([...secs].reverse().find(x=>x.getBoundingClientRect().top<=70)||secs[0]);$('top').style.background=c.backgroundColor;$('top').style.color=c.color;
+  $('prog').style.transform=`scaleX(${scrollY/(document.documentElement.scrollHeight-innerHeight)})`};
+const ask=()=>{if(!q)q=requestAnimationFrame(paint)};addEventListener('scroll',ask,{passive:true});addEventListener('resize',ask);story.addEventListener('transitionend',ask);
 
-    <section class="section experience" id="experience">
-      <header class="section-heading compact"><div><p class="section-kicker">Experience</p><h2>Professional journey.</h2></div></header>
-      <div class="experience-list">
-        <article>
-          <div class="period">Aug 2025 - Feb 2026<span>Rejoined Sep 2026 - Present</span></div>
-          <div>
-            <h3>Flutter Developer</h3>
-            <p class="company">DiziSpark Technologies - Remote</p>
-            <ul>
-              <li>Rejoined in Sep 2026 to own end-to-end delivery of RentMeter, a connected Owner, User and Admin ecosystem across Android, Windows desktop and web.</li>
-              <li>Previously delivered client-focused Flutter applications with responsive UI, reusable role-based workflows, Firebase and REST integrations, validation, debugging and release-ready delivery.</li>
-            </ul>
-          </div>
-        </article>
-        <article>
-          <div class="period">Mar 2026 - Aug 2026</div>
-          <div>
-            <h3>App Developer / Flutter Developer</h3>
-            <p class="company">TechCanOpus Professus LLP - On-site, Rohini, Delhi</p>
-            <ul>
-              <li>Delivered Sahubyte User and Vendor applications covering hardware/software repair requests, vendor acceptance, on-site service completion and required-parts listing using Flutter, Provider/GetX, Firebase and REST APIs.</li>
-              <li>Shipped feature modules for Selorize, a separate Cashify-like phone resale application, including responsive screens, API integrations, validation, reusable components and production bug fixes.</li>
-            </ul>
-          </div>
-        </article>
-        <article>
-          <div class="period">May 2025 - Jul 2025</div>
-          <div>
-            <h3>Android Developer Intern</h3>
-            <p class="company">Brainybeam Info-Tech Pvt. Ltd. - Ahmedabad, Gujarat</p>
-            <ul>
-              <li>Implemented Android UI and feature updates, resolved defects and supported testing through Git-based version control and issue tracking.</li>
-            </ul>
-          </div>
-        </article>
-      </div>
-    </section>
+/* Project list */
+$('list').innerHTML=[
+ ['Schoolhouse','School ERP','An office portal for admissions, fees, staff and transport, with a Flutter app for teachers and families. Built with Flutter and Node.js.',[]],
+ ['Sahubyte','Repair service','Two connected apps. Customers request a repair, technicians handle the visit, job card and parts. Built with Flutter, MVVM and REST APIs.',[['Customer app code','sahubyte_user'],['Technician app code','sahubyte_vendor']]],
+ ['Suraksha Setu','Coaching platform','Courses, quizzes, attendance and certificates for students, instructors and admins, with Razorpay fees. Built with Flutter, PHP and MySQL.',[['See the code','suraksha-setu-flutter']]],
+ ['VedPath','Scripture and quizzes','Scriptures, quizzes, naam jap and daily content. Built with Flutter and Firebase.',[['See the code','vedpath']]],
+ ['MindEase','Guided audio','Mindfulness sessions with daily progress. Built with Flutter and Firebase.',[['See the code','mindease-flutter']]],
+ ['Diet and Nutrition','Calorie tracking','Meal search, food data and progress charts. Built with Flutter and REST APIs.',[['See the code','diet-and-nutrition-flutter']]]
+].map(([n,k,t,l])=>`<li><details name="p"><summary><b>${n}</b><span>${k}</span></summary><div><p>${t}</p>${l.map(([a,u])=>`<a href="${G+u}" target="_blank" rel="noopener">${a}</a>`).join('')}</div></details></li>`).join('');
 
-    <section class="section skills" id="skills">
-      <header class="section-heading compact"><div><p class="section-kicker">Technical skills</p><h2>Tools I use to ship.</h2></div></header>
-      <div class="skill-grid">
-        <div><h3>Languages</h3><p>Dart, Java, JavaScript, PHP, HTML, CSS</p></div>
-        <div><h3>Mobile & State</h3><p>Flutter, Android SDK, Provider, GetX, Bloc, Riverpod</p></div>
-        <div><h3>Backend & Data</h3><p>REST APIs, PHP APIs, Firebase, MySQL, Firestore, JSON</p></div>
-        <div><h3>Tools & Concepts</h3><p>Git, GitHub, Android Studio, VS Code, OOP, Clean Architecture, debugging</p></div>
-      </div>
-    </section>
+/* Headings roll in and figures count up, once */
+if(!calm){
+ all('.rv').forEach(h=>h.innerHTML=h.textContent.split(' ').map((w,i)=>`<span><i style="--i:${i}">${w}</i></span>`).join(' '));
+ const once=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;const t=e.target;once.unobserve(t);
+  if(t.dataset.to){t.style.minHeight='.86em';const to=+t.dataset.to,d=t.dataset.to.includes('.')?1:0,end=t.dataset.end||'',t0=performance.now();
+   const tick=n=>{const k=Math.min(1,(n-t0)/1300);t.textContent=(to*(1-(1-k)**3)).toFixed(k<1?1:d)+end;if(k<1)requestAnimationFrame(tick)};requestAnimationFrame(tick)}
+  else{t.classList.add('in');t.classList.remove('rv0')}}),{rootMargin:'0px 0px -12% 0px'});
+ all('.stars').forEach(e=>e.parentElement.classList.add('rv0'));all('.rv,.fig,.rv0').forEach(e=>once.observe(e))}
 
-    <section class="contact" id="contact">
-      <div><p class="section-kicker">Get in touch</p><h2>Looking for a Flutter developer?</h2><p>I'm available for full-time opportunities and selected freelance products.</p></div>
-      <div class="contact-actions"><a class="button primary" href="mailto:ashishkrsingh499@gmail.com">Send an email</a><a class="button secondary" href="tel:+917488072501">Call: +91 74880 72501</a></div>
-    </section>
-  </main>
-
-  <footer>
-    <span>&copy; <span id="year"></span> Ashish Kumar</span><span>Flutter Developer - Patna, Bihar</span>
-    <div><a href="https://github.com/ashish-kumar108" target="_blank" rel="noopener">GitHub</a><a href="https://linkedin.com/in/sanatanii-ashish" target="_blank" rel="noopener">LinkedIn</a><a href="#top">Top &uarr;</a></div>
-  </footer>
-  <script src="script.js"></script>
+/* Message builder */
+const pick={who:'library',how:'in a register'};
+const opts={who:[['Library','library'],['Clinic','clinic'],['School','school'],['Coaching','coaching centre'],['PG or rentals','rental property'],['Something else','business']],
+            how:[['Register','in a register'],['Excel','in Excel'],['WhatsApp','on WhatsApp'],['An old app','in an old app']]};
+let typing;
+const write=first=>{const m=`Hi Ashish, I run a ${pick.who}. I manage it ${pick.how} today and want to move it to an app. Can we talk?`;
+  $('wa').href='https://wa.me/917488072501?text='+encodeURIComponent(m);
+  $('em').href='mailto:ashishkrsingh499@gmail.com?subject='+encodeURIComponent('App idea')+'&body='+encodeURIComponent(m);
+  clearInterval(typing);if(first||calm)$('msg').textContent=m;else{let n=14;typing=setInterval(()=>{$('msg').textContent=m.slice(0,n+=2);if(n>=m.length)clearInterval(typing)},22)}
+  for(const k in opts)[...$(k).children].forEach((b,i)=>b.setAttribute('aria-pressed',opts[k][i][1]===pick[k]))};
+for(const k in opts){$(k).innerHTML=opts[k].map(o=>`<button>${o[0]}</button>`).join('');
+  $(k).onclick=e=>{const i=[...$(k).children].indexOf(e.target);if(i>=0){pick[k]=opts[k][i][1];write()}}}
+write(true);paint();
+}
+</script>
 </body>
 </html>
