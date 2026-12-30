@@ -333,7 +333,6 @@ $('list').innerHTML=[
  ['Schoolhouse','School ERP','An office portal for admissions, fees, staff and transport, with a Flutter app for teachers and families. Built with Flutter and Node.js.',[]],
  ['Sahubyte','Repair service','Two connected apps. Customers request a repair, technicians handle the visit, job card and parts. Built with Flutter, MVVM and REST APIs.',[['Customer app code','sahubyte_user'],['Technician app code','sahubyte_vendor']]],
  ['Suraksha Setu','Coaching platform','Courses, quizzes, attendance and certificates for students, instructors and admins, with Razorpay fees. Built with Flutter, PHP and MySQL.',[['See the code','suraksha-setu-flutter']]],
- ['VedPath','Scripture and quizzes','Scriptures, quizzes, naam jap and daily content. Built with Flutter and Firebase.',[['See the code','vedpath']]],
  ['MindEase','Guided audio','Mindfulness sessions with daily progress. Built with Flutter and Firebase.',[['See the code','mindease-flutter']]],
  ['Diet and Nutrition','Calorie tracking','Meal search, food data and progress charts. Built with Flutter and REST APIs.',[['See the code','diet-and-nutrition-flutter']]]
 ].map(([n,k,t,l])=>`<li><details name="p"><summary><b>${n}</b><span>${k}</span></summary><div><p>${t}</p>${l.map(([a,u])=>`<a href="${G+u}" target="_blank" rel="noopener">${a}</a>`).join('')}</div></details></li>`).join('');
